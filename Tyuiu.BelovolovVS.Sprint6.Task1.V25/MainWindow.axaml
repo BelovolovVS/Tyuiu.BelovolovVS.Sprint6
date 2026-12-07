@@ -1,0 +1,57 @@
+<Window xmlns="https://github.com/avaloniaui"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        mc:Ignorable="d" d:DesignWidth="800" d:DesignHeight="450"
+        x:Class="Tyuiu.BelovolovVS.Sprint6.Task1.V25.MainWindow"
+        Title="Спринт 6 | Таск 1 | Вариант 25 | Беловолов В.С."
+        Width="780" Height="520"
+        WindowStartupLocation="CenterScreen">
+
+  <Grid Margin="15" RowDefinitions="Auto,*,Auto" ColumnDefinitions="*,*">
+    
+    <Border Grid.Row="0" Grid.Column="0" BorderBrush="Gray" BorderThickness="1" Padding="10" Margin="0,0,10,10">
+      <StackPanel>
+        <TextBlock Text="Условие" FontWeight="Bold" Margin="0,0,0,8"/>
+        <TextBlock TextWrapping="Wrap" Text="Протабулировать функцию F(x) = (5x + 2.5)/(sin(x) - 2) + 2 на диапазоне [-5; 5] с шагом 1. При делении на ноль вернуть 0. Результат вывести в TextBox. Значения округлить до двух знаков после запятой."/>
+      </StackPanel>
+    </Border>
+    
+    <Border Grid.Row="0" Grid.Column="1" Grid.RowSpan="2" BorderBrush="Gray" BorderThickness="1" Padding="10" Margin="0,0,0,10">
+      <StackPanel>
+        <TextBlock Text="Вывод данных" FontWeight="Bold" Margin="0,0,0,8"/>
+        <TextBlock Text="Результат:" Margin="0,0,0,5"/>
+        <TextBox Name="textBoxResult"
+                 AcceptsReturn="True"
+                 IsReadOnly="True"
+                 FontFamily="Consolas"
+                 FontSize="13"
+                 Height="320"
+                 TextWrapping="NoWrap"
+                 ScrollViewer.VerticalScrollBarVisibility="Auto"/>
+      </StackPanel>
+    </Border>
+    
+    <Border Grid.Row="1" Grid.Column="0" BorderBrush="Gray" BorderThickness="1" Padding="10" Margin="0,0,10,10">
+      <StackPanel>
+        <TextBlock Text="Ввод данных" FontWeight="Bold" Margin="0,0,0,10"/>
+
+        <StackPanel Orientation="Horizontal" Margin="0,0,0,8">
+          <TextBlock Text="Старт шага:" VerticalAlignment="Center" Width="90"/>
+          <TextBox Name="textBoxStart" Width="80" Text="-5"/>
+        </StackPanel>
+
+        <StackPanel Orientation="Horizontal">
+          <TextBlock Text="Конец шага:" VerticalAlignment="Center" Width="90"/>
+          <TextBox Name="textBoxStop" Width="80" Text="5"/>
+        </StackPanel>
+      </StackPanel>
+    </Border>
+    
+    <StackPanel Grid.Row="2" Grid.Column="0" Grid.ColumnSpan="2" Orientation="Horizontal" HorizontalAlignment="Left" Spacing="15">
+      <Button Name="buttonHelp" Content="Справка" Width="120" Height="40" Background="DodgerBlue" Foreground="White" Click="ButtonHelp_Click"/>
+      <Button Name="buttonDone" Content="Выполнить" Width="120" Height="40" Background="Green" Foreground="White" Click="ButtonDone_Click"/>
+    </StackPanel>
+
+  </Grid>
+</Window>
