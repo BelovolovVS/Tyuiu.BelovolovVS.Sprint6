@@ -1,0 +1,67 @@
+<Window xmlns="https://github.com/avaloniaui"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        x:Class="Tyuiu.BelovolovVS.Sprint6.Task4.V15.MainWindow"
+        Title="Спринт 6 | Таск 4 | Вариант 15 | Беловолов В.С."
+        Width="780" Height="520"
+        WindowStartupLocation="CenterScreen"
+        CanResize="False">
+
+  <Grid Margin="12" RowDefinitions="Auto,Auto,*,Auto" ColumnDefinitions="220,*">
+
+    <Border Grid.Row="0" Grid.Column="0" Grid.ColumnSpan="2"
+            BorderBrush="Gray" BorderThickness="1" Padding="10" Margin="0,0,0,10">
+      <StackPanel>
+        <TextBlock Text="Условие" FontWeight="Bold" Margin="0,0,0,4"/>
+        <TextBlock TextWrapping="Wrap"
+                   Text="Протабулировать функцию F(x) = sin(x) + 2x/3 - cos(x)*4x на диапазоне [-5; 5] с шагом 1. Результат вывести в textBox, построить график и сохранить в файл OutPutFileTask4V15.txt по нажатию кнопки."/>
+      </StackPanel>
+    </Border>
+
+    <Border Grid.Row="1" Grid.Column="0"
+            BorderBrush="Gray" BorderThickness="1" Padding="10" Margin="0,0,8,10">
+      <StackPanel Spacing="8">
+        <TextBlock Text="Ввод данных" FontWeight="Bold"/>
+        <StackPanel Orientation="Horizontal" Spacing="8">
+          <TextBlock Text="Старт:" VerticalAlignment="Center" Width="50"/>
+          <TextBox Name="textBoxStart" Width="80" Text="-5"/>
+        </StackPanel>
+        <StackPanel Orientation="Horizontal" Spacing="8">
+          <TextBlock Text="Конец:" VerticalAlignment="Center" Width="50"/>
+          <TextBox Name="textBoxStop" Width="80" Text="5"/>
+        </StackPanel>
+      </StackPanel>
+    </Border>
+
+    <StackPanel Grid.Row="1" Grid.Column="1"
+                Orientation="Horizontal" HorizontalAlignment="Right" Spacing="10" Margin="0,0,0,10">
+      <Button Name="buttonDone" Content="Выполнить" Width="110" Height="36"
+              Background="Green" Foreground="White" Click="ButtonDone_Click"/>
+      <Button Name="buttonSave" Content="Сохранить" Width="110" Height="36"
+              Background="DodgerBlue" Foreground="White" Click="ButtonSave_Click"/>
+      <Button Name="buttonHelp" Content="Справка" Width="90" Height="36"
+              Background="SteelBlue" Foreground="White" Click="ButtonHelp_Click"/>
+    </StackPanel>
+
+    <Border Grid.Row="2" Grid.Column="0"
+            BorderBrush="Gray" BorderThickness="1" Padding="8" Margin="0,0,8,10">
+      <StackPanel>
+        <TextBlock Text="Вывод" FontWeight="Bold" Margin="0,0,0,6"/>
+        <TextBox Name="textBoxResult" Height="280" IsReadOnly="True"
+                 FontFamily="Consolas" FontSize="13"
+                 AcceptsReturn="True" TextWrapping="NoWrap"
+                 ScrollViewer.VerticalScrollBarVisibility="Auto"/>
+      </StackPanel>
+    </Border>
+
+    <Border Grid.Row="2" Grid.Column="1"
+            BorderBrush="Gray" BorderThickness="1" Padding="8" Margin="8,0,0,10">
+      <StackPanel>
+        <TextBlock Text="График функции" FontWeight="Bold" HorizontalAlignment="Center" Margin="0,0,0,8"/>
+        <TextBlock Name="textBoxGraphInfo" Text="Нажмите «Выполнить»"
+                   HorizontalAlignment="Center" VerticalAlignment="Center"
+                   TextWrapping="Wrap" Margin="20"/>
+      </StackPanel>
+    </Border>
+
+  </Grid>
+</Window>
