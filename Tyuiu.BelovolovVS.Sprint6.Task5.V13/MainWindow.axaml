@@ -1,0 +1,52 @@
+<Window xmlns="https://github.com/avaloniaui"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        x:Class="Tyuiu.BelovolovVS.Sprint6.Task5.V13.MainWindow"
+        Title="Спринт 6 | Таск 5 | Вариант 13 | Беловолов В.С."
+        Width="820" Height="520"
+        WindowStartupLocation="CenterScreen"
+        CanResize="False">
+
+  <Grid Margin="12" RowDefinitions="Auto,*,Auto" ColumnDefinitions="240,*">
+
+    <Border Grid.Row="0" Grid.Column="0" Grid.ColumnSpan="2"
+            BorderBrush="Gray" BorderThickness="1" Padding="10" Margin="0,0,0,10">
+      <StackPanel>
+        <TextBlock Text="Условие" FontWeight="Bold" Margin="0,0,0,4"/>
+        <TextBlock TextWrapping="Wrap"
+                   Text="Прочитать данные из файла InPutFileTask5V13.txt. Вывести в dataGridView все числа меньше 10. Построить диаграмму по этим значениям. Округлить до трёх знаков после запятой."/>
+      </StackPanel>
+    </Border>
+
+    <Border Grid.Row="1" Grid.Column="0"
+            BorderBrush="Gray" BorderThickness="1" Padding="8" Margin="0,0,8,10">
+      <StackPanel>
+        <TextBlock Text="Вывод данных:" FontWeight="Bold" Margin="0,0,0,6"/>
+        <TextBox Name="textBoxResult" Height="320" IsReadOnly="True"
+                 FontFamily="Consolas" FontSize="13"
+                 AcceptsReturn="True" TextWrapping="NoWrap"
+                 ScrollViewer.VerticalScrollBarVisibility="Auto"/>
+      </StackPanel>
+    </Border>
+
+    <Border Grid.Row="1" Grid.Column="1"
+            BorderBrush="Gray" BorderThickness="1" Padding="8" Margin="0,0,0,10">
+      <StackPanel>
+        <TextBlock Text="Диаграмма" FontWeight="Bold" HorizontalAlignment="Center" Margin="0,0,0,8"/>
+        <TextBlock Name="textBoxGraphInfo" Text="Нажмите «Выполнить»"
+                   HorizontalAlignment="Center" VerticalAlignment="Center"
+                   TextWrapping="Wrap" Margin="20"/>
+      </StackPanel>
+    </Border>
+
+    <StackPanel Grid.Row="2" Grid.Column="0" Grid.ColumnSpan="2"
+                Orientation="Horizontal" HorizontalAlignment="Right" Spacing="10">
+      <Button Name="buttonDone" Content="Выполнить" Width="110" Height="36"
+              Background="Green" Foreground="White" Click="ButtonDone_Click"/>
+      <Button Name="buttonOpen" Content="Открыть файл" Width="120" Height="36"
+              Background="DodgerBlue" Foreground="White" Click="ButtonOpen_Click"/>
+      <Button Name="buttonHelp" Content="Справка" Width="90" Height="36"
+              Background="SteelBlue" Foreground="White" Click="ButtonHelp_Click"/>
+    </StackPanel>
+
+  </Grid>
+</Window>
