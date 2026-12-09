@@ -1,0 +1,57 @@
+<Window xmlns="https://github.com/avaloniaui"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        mc:Ignorable="d" d:DesignWidth="650" d:DesignHeight="380"
+        x:Class="Tyuiu.BelovolovVS.Sprint6.Task0.V20.MainWindow"
+        Title="Спринт 6 | Таск 0 | Вариант 20 | Беловолов В.С."
+        Width="650" Height="380"
+        WindowStartupLocation="CenterScreen"
+        CanResize="False">
+
+  <Grid Margin="15" RowDefinitions="Auto,Auto,*,Auto" ColumnDefinitions="*,*">
+    
+    <Border Grid.Row="0" Grid.Column="0" Grid.ColumnSpan="2"
+            BorderBrush="Gray" BorderThickness="1" Padding="12" Margin="0,0,0,12">
+      <StackPanel>
+        <TextBlock Text="Условие" FontWeight="Bold" Margin="0,0,0,6"/>
+        <TextBlock TextWrapping="Wrap"
+                   Text="Вычислить значение выражения при x = 3. Результат вывести в TextBox. Округлить до трёх знаков после запятой."/>
+      </StackPanel>
+    </Border>
+    
+    <Border Grid.Row="1" Grid.Column="0"
+            BorderBrush="Gray" BorderThickness="1" Padding="12" Margin="0,0,8,12">
+      <StackPanel>
+        <TextBlock Text="Ввод данных" FontWeight="Bold" Margin="0,0,0,10"/>
+        <StackPanel Orientation="Horizontal">
+          <TextBlock Text="Переменная X:" VerticalAlignment="Center" Width="100"/>
+          <TextBox Name="textBoxX" Width="80" Text="3"/>
+        </StackPanel>
+      </StackPanel>
+    </Border>
+
+    <!-- Вывод данных -->
+    <Border Grid.Row="1" Grid.Column="1"
+            BorderBrush="Gray" BorderThickness="1" Padding="12" Margin="8,0,0,12">
+      <StackPanel>
+        <TextBlock Text="Вывод данных" FontWeight="Bold" Margin="0,0,0,10"/>
+        <StackPanel Orientation="Horizontal">
+          <TextBlock Text="Результат:" VerticalAlignment="Center" Width="80"/>
+          <TextBox Name="textBoxResult" Width="100" IsReadOnly="True"/>
+        </StackPanel>
+      </StackPanel>
+    </Border>
+    
+    <StackPanel Grid.Row="3" Grid.Column="0" Grid.ColumnSpan="2"
+                Orientation="Horizontal" HorizontalAlignment="Right" Spacing="12">
+      <Button Name="buttonHelp" Content="?" Width="45" Height="35"
+              Background="DodgerBlue" Foreground="White"
+              Click="ButtonHelp_Click"/>
+      <Button Name="buttonDone" Content="Выполнить" Width="110" Height="35"
+              Background="Green" Foreground="White"
+              Click="ButtonDone_Click"/>
+    </StackPanel>
+
+  </Grid>
+</Window>
