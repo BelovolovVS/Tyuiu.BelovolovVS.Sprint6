@@ -8,24 +8,21 @@ namespace Tyuiu.BelovolovVS.Sprint6.Task3.V7.Lib
         public int[,] Calculate(int[,] matrix)
         {
             int rows = matrix.GetLength(0);
-            int cols = matrix.GetLength(1);
-
-            int[] indices = new int[rows];
-            for (int i = 0; i < rows; i++)
-                indices[i] = i;
             
-            Array.Sort(indices, (a, b) => matrix[a, 3].CompareTo(matrix[b, 3]));
-
-            int[,] result = new int[rows, cols];
+            int[] column = new int[rows];
             for (int i = 0; i < rows; i++)
             {
-                for (int j = 0; j < cols; j++)
-                {
-                    result[i, j] = matrix[indices[i], j];
-                }
+                column[i] = matrix[i, 3];
+            }
+            
+            Array.Sort(column);
+            
+            for (int i = 0; i < rows; i++)
+            {
+                matrix[i, 3] = column[i];
             }
 
-            return result;
+            return matrix;
         }
     }
 }

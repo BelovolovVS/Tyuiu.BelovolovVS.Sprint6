@@ -10,8 +10,7 @@
         CanResize="False">
 
   <Grid Margin="15" RowDefinitions="Auto,*,Auto" ColumnDefinitions="*,*">
-
-    <!-- Условие -->
+      
     <Border Grid.Row="0" Grid.Column="0" Grid.ColumnSpan="2"
             BorderBrush="Gray" BorderThickness="1" Padding="12" Margin="0,0,0,12">
       <StackPanel>
@@ -20,8 +19,7 @@
                    Text="Дан массив 5 на 5 элементов. Выполнить сортировку по возрастанию в четвертом столбце. Результат вывести в DataGridView."/>
       </StackPanel>
     </Border>
-
-    <!-- Исходная матрица -->
+    
     <Border Grid.Row="1" Grid.Column="0"
             BorderBrush="Gray" BorderThickness="1" Padding="10" Margin="0,0,8,12">
       <StackPanel>
@@ -33,8 +31,7 @@
                  ScrollViewer.VerticalScrollBarVisibility="Auto"/>
       </StackPanel>
     </Border>
-
-    <!-- Результат -->
+    
     <Border Grid.Row="1" Grid.Column="1"
             BorderBrush="Gray" BorderThickness="1" Padding="10" Margin="8,0,0,12">
       <StackPanel>
@@ -46,8 +43,7 @@
                  ScrollViewer.VerticalScrollBarVisibility="Auto"/>
       </StackPanel>
     </Border>
-
-    <!-- Кнопки -->
+    
     <StackPanel Grid.Row="2" Grid.Column="0" Grid.ColumnSpan="2"
                 Orientation="Horizontal" HorizontalAlignment="Right" Spacing="12">
       <Button Name="buttonHelp" Content="?" Width="45" Height="35"
