@@ -1,0 +1,53 @@
+<Window xmlns="https://github.com/avaloniaui"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        x:Class="Tyuiu.BelovolovVS.Sprint6.Task6.V21.MainWindow"
+        Title="Спринт 6 | Таск 6 | Вариант 21 | Беловолов В.С."
+        Width="900" Height="550"
+        WindowStartupLocation="CenterScreen"
+        CanResize="True">
+
+  <Grid Margin="12" RowDefinitions="Auto,Auto,*,Auto" ColumnDefinitions="*,*">
+
+    <Border Grid.Row="0" Grid.Column="0" Grid.ColumnSpan="2"
+            BorderBrush="Gray" BorderThickness="1" Padding="10" Margin="0,0,0,10">
+      <StackPanel>
+        <TextBlock Text="Условие" FontWeight="Bold" Margin="0,0,0,4"/>
+        <TextBlock TextWrapping="Wrap"
+                   Text="Дан файл InPutFileTask6V21.txt который может находиться в любом месте на диске. Загрузить файл в textBoxIn через openFileDialog. Вывести слова в которых встречается g в результирующую строку и вывести её в textBoxOut."/>
+      </StackPanel>
+    </Border>
+
+    <StackPanel Grid.Row="1" Grid.Column="0" Grid.ColumnSpan="2"
+                Orientation="Horizontal" Spacing="10" Margin="0,0,0,10">
+      <Button Name="buttonOpen" Content="Открыть файл" Width="130" Height="36"
+              Background="DodgerBlue" Foreground="White" Click="ButtonOpen_Click"/>
+      <Button Name="buttonDone" Content="Выполнить" Width="110" Height="36"
+              Background="Green" Foreground="White" IsEnabled="False" Click="ButtonDone_Click"/>
+      <Button Name="buttonHelp" Content="Справка" Width="90" Height="36"
+              Background="SteelBlue" Foreground="White" Click="ButtonHelp_Click"/>
+    </StackPanel>
+
+    <Border Grid.Row="2" Grid.Column="0"
+            BorderBrush="Gray" BorderThickness="1" Padding="8" Margin="0,0,8,0">
+      <StackPanel>
+        <TextBlock Text="Ввод:" FontWeight="Bold" Margin="0,0,0,6"/>
+        <TextBox Name="textBoxIn" Height="320"
+                 AcceptsReturn="True" TextWrapping="Wrap"
+                 FontFamily="Consolas" FontSize="13"
+                 ScrollViewer.VerticalScrollBarVisibility="Auto"/>
+      </StackPanel>
+    </Border>
+
+    <Border Grid.Row="2" Grid.Column="1"
+            BorderBrush="Gray" BorderThickness="1" Padding="8">
+      <StackPanel>
+        <TextBlock Text="Вывод:" FontWeight="Bold" Margin="0,0,0,6"/>
+        <TextBox Name="textBoxOut" Height="320" IsReadOnly="True"
+                 AcceptsReturn="True" TextWrapping="Wrap"
+                 FontFamily="Consolas" FontSize="13"
+                 ScrollViewer.VerticalScrollBarVisibility="Auto"/>
+      </StackPanel>
+    </Border>
+
+  </Grid>
+</Window>
