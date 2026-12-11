@@ -20,7 +20,7 @@ namespace Tyuiu.BelovolovVS.Sprint6.Task5.V13.Lib
                     len++;
                 }
             }
-            
+
             double[] numsArray = new double[len];
             int index = 0;
 
@@ -29,6 +29,8 @@ namespace Tyuiu.BelovolovVS.Sprint6.Task5.V13.Lib
                 string line;
                 while ((line = reader.ReadLine()) != null)
                 {
+                    line = line.Replace(',', '.');
+
                     numsArray[index] = Math.Round(
                         Convert.ToDouble(line, CultureInfo.InvariantCulture), 3);
                     index++;

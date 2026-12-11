@@ -31,16 +31,29 @@ namespace Tyuiu.BelovolovVS.Sprint6.Task5.V13
 
                 double[] numsMass = ds.LoadFromDataFile(path);
 
-                textBoxResult.Text = "";
+                // Левый TextBox — таблица
                 StringBuilder sb = new StringBuilder();
-
                 for (int i = 0; i < numsMass.Length; i++)
                 {
                     sb.AppendLine($"{i}\t{numsMass[i]}");
                 }
-
                 textBoxResult.Text = sb.ToString();
-                textBoxGraphInfo.Text = $"Найдено значений < 10: {numsMass.Length}";
+
+                // Правая часть — "диаграмма"
+                StringBuilder graph = new StringBuilder();
+                graph.AppendLine($"Найдено значений < 10: {numsMass.Length}\n");
+                graph.AppendLine("Значения:");
+                graph.AppendLine("─────────────────────");
+
+                for (int i = 0; i < numsMass.Length; i++)
+                {
+                    int bars = (int)Math.Abs(numsMass[i] * 2);
+                    if (bars > 30) bars = 30;
+                    string bar = new string('█', bars);
+                    graph.AppendLine($"{i,2}: {numsMass[i],8:F3}  {bar}");
+                }
+
+                textBoxGraphInfo.Text = graph.ToString();
             }
             catch (Exception ex)
             {
@@ -89,7 +102,7 @@ namespace Tyuiu.BelovolovVS.Sprint6.Task5.V13
                     {
                         new TextBlock
                         {
-                            Text = "таск 5 выполнил студент группы ПИНб-26-1 Беловолов В.С.",
+                            Text = "Таск 5 выполнил студент группы ПИНб-26-1 Беловолов В.С.",
                             TextWrapping = TextWrapping.Wrap
                         },
                         okButton
