@@ -14,7 +14,7 @@ namespace Tyuiu.BelovolovVS.Sprint6.Task6.V21.Lib
             string[] words = content.Split(new char[] { ' ', '\n', '\r', '\t' },
                 StringSplitOptions.RemoveEmptyEntries);
 
-            var result = words.Where(w => w.Contains('g') || w.Contains('G'));
+            var result = words.Where(w => w.Contains('g'));
 
             return string.Join(" ", result);
         }
