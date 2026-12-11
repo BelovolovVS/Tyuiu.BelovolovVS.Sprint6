@@ -7,25 +7,23 @@ namespace Tyuiu.BelovolovVS.Sprint6.Task2.V1.Lib
     {
         public double[] GetMassFunction(int startValue, int stopValue)
         {
-            int len = (stopValue - startValue) + 1;
-            double[] valueArray = new double[len];
+            double[] valueArray = new double[(stopValue - startValue) + 1];
             int count = 0;
 
             for (int x = startValue; x <= stopValue; x++)
             {
                 double y;
-                
+
                 if (2 - 2 * x == 0)
                 {
                     y = 0;
                 }
                 else
                 {
-                    y = Math.Cos(x) + Math.Sin(x) / (2 - 2 * x) - 4 * x;
-                    y = Math.Round(y, 2);
+                    y = Math.Cos(x) + Math.Sin(x) / (2.0 - 2.0 * x) - 4.0 * x;
                 }
 
-                valueArray[count] = y;
+                valueArray[count] = Math.Round(y, 2);
                 count++;
             }
 
